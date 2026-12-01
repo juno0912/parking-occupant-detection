@@ -39,7 +39,7 @@ def test_message_padding_hits_requested_size(size):
 
 
 def test_kind():
-    assert [cb.kind(p) for p in cb.PROTOS] == ["udp", "http", "http", "mqtt", "mqtt"]
+    assert [cb.kind(p) for p in cb.PROTOS] == ["udp", "tcp", "http", "http", "mqtt", "mqtt"]
 
 
 # ---- 분석 -----------------------------------------------------------------
@@ -80,7 +80,7 @@ def test_verdict_normal_run_pass():
 
 # ---- localhost 왕복 ---------------------------------------------------------
 
-@pytest.mark.parametrize("proto, sock", [("udp", socket.SOCK_DGRAM), ("http", socket.SOCK_STREAM),
+@pytest.mark.parametrize("proto, sock", [("udp", socket.SOCK_DGRAM), ("tcp", socket.SOCK_STREAM), ("http", socket.SOCK_STREAM),
                                          ("http-new", socket.SOCK_STREAM)])
 def test_localhost_round_trip(tmp_path, proto, sock):
     port = free_port(sock)

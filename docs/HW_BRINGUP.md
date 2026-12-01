@@ -39,7 +39,7 @@ Pi 5대(A·B·RGB 카메라, C 판정, D 출력)를 실제 장비에 연결할 �
   - 설정 파일을 Pi에서 직접 고치면 `git pull`할 때 충돌이 난다 → 실기용 파일을 따로 만들어 저장소에 넣고, Pi에서는 고치지 않는다
 - [ ] **RGB를 판정에 어떻게 넣을지 결정** (§6-1). 현재 Aggregator는 RGB도 A·B와 똑같이 다룬다
 - [ ] **모델 파일** `yolo11n_320.onnx`를 USB 메모리에 준비 (git에 없음, `*.onnx` 무시됨)
-- [ ] **측정 도구**: `bench`, `camcheck`, `mcucheck`, `commbench`는 팀 저장소에 없다 (step5 sim-tools 전). 개인 저장소 복사본으로 가져가거나 step5를 먼저 넣는다
+- [ ] **측정 도구**: `bench`, `camcheck`, `mcucheck`는 팀 저장소에 없다 (step5 sim-tools 전). 개인 저장소 복사본으로 가져가거나 step5를 먼저 넣는다. `commbench`(통신 방식 비교)와 실기 판정 경로 측정용 `hub_probe`·`link_report`는 `psafe.tools`에 있다 (2026-12-01)
   - `camcheck`도 cv2 기반이라 CSI 카메라에서는 `rpicam-hello` / `rpicam-vid`로 대신한다
 
 ### 1-2. 출력 장치 (D)
@@ -109,6 +109,12 @@ Pi 5대(A·B·RGB 카메라, C 판정, D 출력)를 실제 장비에 연결할 �
   노드: python -m psafe.tools.commbench client --proto udp --server <C IP>:6000 --rate 5 --seconds 60 --log cli_<노드>.csv
   분석: python -m psafe.tools.commbench analyze cli_<노드>.csv srv_<노드>.csv
   ```
+- [ ] 실제 판정 경로(노드 → C)로 측정: C를 `hub_probe`로 띄우고 노드는 평소처럼 실행, 끝나면 `link_report`
+  ```
+  C:    PYTHONPATH=src python -m psafe.tools.hub_probe --csv logs/<실행>.csv --config config/hub_c.yaml 2>&1 | tee logs/<실행>_c.log
+  분석: python -m psafe.tools.link_report logs/<실행>.csv logs/<실행>_c.log --expect EMPTY   # 빈 장면일 때
+  ```
+  지연을 네트워크 몫(왕복 시간)과 노드 몫(근거 나이: 프레임 나이 + 추론)으로 나눠 보여 준다. 가짜 화면과 실제 카메라는 노드 몫만 달라진다
 - [ ] A·B·RGB(모두 Wi-Fi), D 각각 → §4 M-1~M-3에 기록
 - [ ] Wi-Fi 절전 **켬/끔 두 번** 측정 (EXP-012 남은 항목 ⑤)
 

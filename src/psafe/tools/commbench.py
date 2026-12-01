@@ -274,6 +274,9 @@ class Server:
 
         class Handler(http.server.BaseHTTPRequestHandler):
             protocol_version = "HTTP/1.1"          # keep-alive 허용
+            # 응답 헤더(end_headers)와 본문(wfile.write)이 따로 나가서, Nagle + 상대의 지연 ACK(약 40 ms)에
+            # 본문이 묶였다 (Pi localhost 50 Hz 시험에서 25개 중 12개만 응답). StreamRequestHandler 옵션으로 끈다
+            disable_nagle_algorithm = True
 
             def do_POST(self):
                 n = int(self.headers.get("Content-Length", 0))
