@@ -1,0 +1,70 @@
+09:56:47.818 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_timeout) | B: 무응답 | confirm=- t=2514.03
+09:56:47.819 INFO  MainThread psafe.hub | hub C (boot 368e4bc9) listening on 0.0.0.0:5005, nodes B=192.168.20.10:5007
+09:56:51.618 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_init) | B: 0명 INIT (no_decision_yet) - | confirm=- t=2517.83
+09:56:52.218 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 739ms | confirm=- t=2518.43
+09:56:52.419 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 805ms | confirm=- t=2518.63
+09:56:52.842 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 6, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:56:57.843 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 31, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:02.873 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 56, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:07.878 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 81, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:12.219 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 606ms | confirm=- t=2538.43
+09:57:12.619 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 943ms | confirm=- t=2538.83
+09:57:12.879 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 106, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:17.880 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 131, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:22.880 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 156, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:27.881 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 181, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:28.419 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 739ms | confirm=- t=2554.63
+09:57:30.419 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 805ms | confirm=- t=2556.63
+09:57:32.882 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 206, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:37.882 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 231, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:42.883 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 256, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:47.884 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 281, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:48.419 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 615ms | confirm=- t=2574.63
+09:57:49.019 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 806ms | confirm=- t=2575.23
+09:57:52.819 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 739ms | confirm=- t=2579.03
+09:57:52.885 INFO  MainThread psafe.hub | status: CHECKING (B_verifying) | rx {'ok': 306, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:57:53.219 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 744ms | confirm=- t=2579.43
+09:57:57.886 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 331, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:02.886 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 356, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:06.419 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 672ms | confirm=- t=2592.63
+09:58:06.619 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 739ms | confirm=- t=2592.83
+09:58:07.887 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 381, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:12.888 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 406, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:16.819 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 672ms | confirm=- t=2603.03
+09:58:17.019 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 738ms | confirm=- t=2603.23
+09:58:17.889 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 431, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:22.890 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 456, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:27.891 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 481, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:32.892 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 506, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:37.892 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 531, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:42.893 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 556, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:47.923 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 582, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:51.219 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 672ms | confirm=- t=2637.43
+09:58:51.419 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 738ms | confirm=- t=2637.63
+09:58:52.923 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 607, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:58:57.924 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 632, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:02.924 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 657, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:07.924 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 682, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:09.219 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 538ms | confirm=- t=2655.43
+09:59:10.019 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 806ms | confirm=- t=2656.23
+09:59:12.925 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 707, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:17.926 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 732, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:18.419 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 739ms | confirm=- t=2664.63
+09:59:18.618 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 739ms | confirm=- t=2664.83
+09:59:22.926 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 757, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:27.927 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 782, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:30.218 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 738ms | confirm=- t=2676.43
+09:59:30.419 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 805ms | confirm=- t=2676.63
+09:59:32.928 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 807, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:37.928 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 832, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:42.929 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 857, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:47.929 INFO  MainThread psafe.hub | status: UNKNOWN (B_fault) | rx {'ok': 882, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:48.419 INFO  heartbeat psafe.ui.console | [CHECKING] 확인 중 (B_verifying) | B: 0명 VERIFYING 538ms | confirm=- t=2694.63
+09:59:49.419 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_fault) | B: 0명 FAULT (stale_frame) 871ms | confirm=- t=2695.63
+09:59:50.618 INFO  heartbeat psafe.ui.console | [UNKNOWN ] 판단 불가 (B_timeout) | B: 무응답 | confirm=- t=2696.83
+09:59:52.929 INFO  MainThread psafe.hub | status: UNKNOWN (B_timeout) | rx {'ok': 893, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+09:59:57.929 INFO  MainThread psafe.hub | status: UNKNOWN (B_timeout) | rx {'ok': 893, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+10:00:02.959 INFO  MainThread psafe.hub | status: UNKNOWN (B_timeout) | rx {'ok': 893, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0} | rejected {'wrong_type': 0, 'no_echo': 1}
+10:00:07.327 INFO  MainThread psafe.hub | interrupted
+10:00:07.362 INFO  MainThread psafe.ui.console | [UNKNOWN ] 판단 불가 (shutdown) | B: 무응답 | confirm=- t=2713.57
+10:00:07.363 INFO  MainThread psafe.hub | hub done: 998 heartbeats, rx {'ok': 893, 'restart': 1, 'dup': 0, 'old_boot': 0, 'unknown_node': 0}, rejected {'wrong_type': 0, 'no_echo': 1}

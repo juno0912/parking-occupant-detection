@@ -1,0 +1,15 @@
+10:00:57.350 INFO  MainThread psafe.detector.yolo | loaded yoloModels/yolo26n_640_v1_person_320.onnx: input 320, 1 classes, output [1, 5, 2100]
+10:00:57.566 INFO  heartbeat psafe.output.console | [N] INIT      reason=no_decision_yet        seq=-1 t=2730.41
+10:00:57.766 INFO  heartbeat psafe.output.console | [N] VERIFYING reason=verifying              seq=0 t=2730.58
+10:01:00.966 INFO  heartbeat psafe.output.console | [Y] CLEAR     reason=clear                  seq=47 t=2733.74
+10:01:07.569 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 67 | avg infer 119.3 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR
+10:01:17.590 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.1 | dropped 135 | avg infer 119.8 ms | bright 89..90 contrast 1.2..1.2 diff 1.28..1.33 | Y CLEAR
+10:01:27.601 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.3 | dropped 203 | avg infer 119.6 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR
+10:01:37.616 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 271 | avg infer 119.7 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR
+10:01:47.639 INFO  MainThread psafe.runner | fps capture 15.1 / model 8.1 | dropped 340 | avg infer 120.1 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.34 | Y CLEAR
+10:01:57.669 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.1 | dropped 409 | avg infer 120.2 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.34 | Y CLEAR
+10:02:07.673 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 478 | avg infer 120.3 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR
+10:02:17.699 INFO  MainThread psafe.runner | fps capture 15.1 / model 8.1 | dropped 547 | avg infer 120.4 ms | bright 89..90 contrast 1.2..1.2 diff 1.30..1.33 | Y CLEAR
+10:02:27.707 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 615 | avg infer 120.4 ms | bright 89..90 contrast 1.2..1.2 diff 1.28..1.33 | Y CLEAR
+10:02:37.712 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 683 | avg infer 120.3 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR
+10:02:47.724 INFO  MainThread psafe.runner | fps capture 15.0 / model 8.2 | dropped 751 | avg infer 120.3 ms | bright 89..90 contrast 1.2..1.2 diff 1.29..1.33 | Y CLEAR

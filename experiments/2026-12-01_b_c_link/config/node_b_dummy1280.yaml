@@ -1,0 +1,53 @@
+# Pi B: dummy 빈 장면 + 팀 YOLO ONNX + Pi C UDP 보고.
+# 실행 기준 디렉터리: ~/psafe. 원본: config/node_b.yaml (b06891e).
+
+source:
+  name: dummy
+  options:
+    # 실제 NoIR(imx708) 출력 모드는 미확정. docs/dataset_v2_2026-11-30/README.md
+    # §2-4의 크롭 전 렌더 1280×720을 잠정 채택(창문 크롭 후 1280×528).
+    # docs/camera_study_2026-11-26/camera_study.md는 Wide 화각을 가정하며 출력 크기·fps는 제시하지 않는다.
+    width: 1280
+    height: 720
+    # dummy.py는 fps 옵션을 받지 않는다. 아래 시나리오의 fps: 15를 사용한다.
+    # 15 fps는 EXPERIMENTS.md E-08/EXP-005의 Pi 4 권장 시작값이다.
+    scenario: scenarios/multi/b_empty.yaml
+    loop: true
+
+model:
+  name: yolo_onnx
+  options:
+    # PR #23 팀 모델 (yolo26n, person 1클래스, 입력 320×320 정사각). 2026-12-01 B에서 확인:
+    #   threads 4 → p50 89 ms, threads 3 → p50 99 ms (onnxruntime 1.32, 무작위 입력 15회)
+    # 256×640 모델은 레포 검출기가 정사각 입력만 지원해서(yolo_onnx.input_size: int) 아직 못 쓴다.
+    weights: yoloModels/yolo26n_640_v1_person_320.onnx
+    conf_threshold: 0.20
+    threads: 4
+    # names = {0: 'person'} 이라 class_map 불필요
+
+outputs:
+  - name: console
+    options: {}
+
+fsm:
+  person_conf_low: 0.30
+  clear_time_s: 3.0
+  clear_min_frames: 10
+  max_frame_age_ms: 500 # E-08: 프레임 나이(대기 + 추론 포함) 한도
+  fault_recover_frames: 5
+  roi: [[0.1, 0.1], [0.9, 0.1], [0.9, 0.9], [0.1, 0.9]]
+
+runner:
+  mode: threaded
+  heartbeat_ms: 200
+  max_decision_age_ms: 600
+  metrics_interval_s: 10
+
+link:
+  node: B
+  hub: 192.168.20.42:5005
+  bind: 0.0.0.0:5007
+  node_timeout_ms: 500
+  # FSM_FLOW.md 5-2: 10장 / 6 fps + 하트비트·판정 최대 0.4초 ≈ 2.1초 + 통신.
+  # C의 3초 이내 재확인을 위해 실제 처리 6 fps 이상을 실험 목표로 둔다(HW_BRINGUP M-5).
+  confirm_frames: 10

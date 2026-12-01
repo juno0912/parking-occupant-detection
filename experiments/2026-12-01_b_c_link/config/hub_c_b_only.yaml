@@ -1,0 +1,18 @@
+# B·C 2대 통신 시험용 허브 C (Pi C = 192.168.20.42)
+# 원본: team_repo/config/hub_c.yaml. 바꾼 것: bind = 0.0.0.0, 노드는 B(192.168.20.10)만,
+# 출력은 콘솔만 (state_server·D 없이 통신만 본다). A가 목록에 있으면 A_timeout으로 계속 UNKNOWN이 된다.
+
+hub:
+  node: C
+  bind: 0.0.0.0:5005
+  nodes:
+    - { name: B, address: 192.168.20.10:5007 }
+  heartbeat_ms: 200
+  node_timeout_ms: 500
+  max_evidence_age_ms: 1000
+  confirm_timeout_s: 3.0
+  metrics_interval_s: 5
+
+outputs:
+  - name: console
+    options: {}

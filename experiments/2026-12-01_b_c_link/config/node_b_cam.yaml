@@ -1,0 +1,44 @@
+# Pi B 실기: NoIR 카메라(picamera2) + 팀 YOLO 256x640 모델 -> C(192.168.20.42) UDP 보고.
+# 브랜치 feature/camera-rect-input (PR #25) 필요. 레포 루트에서 실행.
+
+source:
+  name: picamera2
+  options:
+    width: 1280               # PR #24 cam_test_bench와 같은 카메라 설정
+    height: 960
+    fps: 30
+    # crop: [0, 216, 1280, 528]   # 실제 설치 후 창문 영역으로 (데이터셋은 1280x528 크롭)
+
+model:
+  name: yolo_onnx
+  options:
+    weights: yoloModels/yolo26n_640_v1_person_256x640.onnx   # 입력 [256, 640] (높이, 너비), person 1클래스
+    conf_threshold: 0.20
+    threads: 3                # 1코어는 카메라·러너 몫으로 남김 (가짜 화면 1차 실험에서 4코어 경쟁 시 stale_frame)
+
+outputs:
+  - name: console
+    options: {}
+
+fsm:
+  person_conf_low: 0.30
+  clear_time_s: 3.0
+  clear_min_frames: 10
+  max_frame_age_ms: 500 # E-08: 프레임 나이(대기 + 추론 포함) 한도
+  fault_recover_frames: 5
+  roi: [[0.1, 0.1], [0.9, 0.1], [0.9, 0.9], [0.1, 0.9]]
+
+runner:
+  mode: threaded
+  heartbeat_ms: 200
+  max_decision_age_ms: 600
+  metrics_interval_s: 10
+
+link:
+  node: B
+  hub: 192.168.20.42:5005
+  bind: 0.0.0.0:5007
+  node_timeout_ms: 500
+  # FSM_FLOW.md 5-2: 10장 / 6 fps + 하트비트·판정 최대 0.4초 ≈ 2.1초 + 통신.
+  # C의 3초 이내 재확인을 위해 실제 처리 6 fps 이상을 실험 목표로 둔다(HW_BRINGUP M-5).
+  confirm_frames: 10

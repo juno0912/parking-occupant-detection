@@ -1,0 +1,37 @@
+10:12:56.180 INFO  MainThread psafe.detector.yolo | loaded yoloModels/yolo26n_640_v1_person_256x640.onnx: input 256x640 (HxW), 1 classes, output [1, 5, 3360]
+[0:57:29.543313390] [4254]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:57:29.562969580] [4263]  WARN CameraSensorProperties camera_sensor_properties.cpp:626 No static properties available for 'imx708_wide_noir'
+[0:57:29.563035690] [4263]  WARN CameraSensorProperties camera_sensor_properties.cpp:628 Please consider updating the camera sensor properties database
+[0:57:29.563104337] [4263]  INFO RPI pipeline_base.cpp:1144 Using configuration file '/usr/share/libcamera/pipeline/rpi/vc4/rpi_apps.yaml'
+[0:57:29.585028294] [4263]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/vc4/imx708_wide_noir.json
+[0:57:29.589707990] [4263]  WARN CameraSensor camera_sensor_legacy.cpp:518 'imx708_wide_noir': No sensor delays found in static properties. Assuming unverified defaults.
+[0:57:29.590285718] [4263]  INFO Camera camera_manager.cpp:223 Adding camera '/base/soc/i2c0mux/i2c@1/imx708@1a' for pipeline handler rpi/vc4
+[0:57:29.590306273] [4263]  INFO RPI vc4.cpp:445 Registered camera /base/soc/i2c0mux/i2c@1/imx708@1a to Unicam device /dev/media1 and ISP device /dev/media0
+10:12:56.745 INFO  MainThread picamera2.picamera2 | Initialization successful.
+10:12:56.746 INFO  MainThread picamera2.picamera2 | Camera now open.
+10:12:56.751 INFO  MainThread picamera2.picamera2 | Camera configuration has been adjusted!
+[0:57:29.597899981] [4254]  INFO Camera camera.cpp:1216 configuring streams: (0) 1280x960-RGB888/Rec709/Rec709/None/Full (1) 1536x864-SBGGR10_CSI2P/RAW
+[0:57:29.598302195] [4263]  INFO RPI vc4.cpp:620 Sensor: /base/soc/i2c0mux/i2c@1/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected unicam format: 1536x864-pBAA/RAW
+10:12:56.753 INFO  MainThread picamera2.picamera2 | Configuration successful!
+10:12:56.790 INFO  MainThread picamera2.picamera2 | Camera started
+10:12:58.790 INFO  MainThread psafe.source.picamera2 | picamera2 0 opened: sensor (1296, 972) -> 1280x960 @ 30 fps, crop None
+10:12:58.791 INFO  heartbeat psafe.output.console | [N] INIT      reason=no_decision_yet        seq=-1 t=3451.64
+10:12:58.992 INFO  heartbeat psafe.output.console | [N] VERIFYING reason=verifying              seq=0 t=3451.84
+10:13:02.192 INFO  heartbeat psafe.output.console | [Y] CLEAR     reason=clear                  seq=93 t=3454.93
+10:13:08.807 INFO  MainThread psafe.runner | fps capture 30.1 / model 5.4 | dropped 245 | avg infer 176.1 ms | bright 118..119 contrast 72.0..72.9 diff 1.13..1.30 | Y CLEAR
+10:13:18.830 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 491 | avg infer 175.9 ms | bright 118..119 contrast 71.9..72.9 diff 1.13..1.68 | Y CLEAR
+10:13:28.856 INFO  MainThread psafe.runner | fps capture 29.9 / model 5.6 | dropped 736 | avg infer 175.1 ms | bright 117..119 contrast 71.6..72.9 diff 1.13..1.40 | Y CLEAR
+10:13:38.875 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 981 | avg infer 174.7 ms | bright 117..118 contrast 71.7..72.9 diff 1.13..1.32 | Y CLEAR
+10:13:48.877 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 1226 | avg infer 174.9 ms | bright 117..118 contrast 71.8..72.8 diff 1.13..1.36 | Y CLEAR
+10:13:58.902 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 1473 | avg infer 175.0 ms | bright 117..118 contrast 71.6..72.7 diff 1.14..1.53 | Y CLEAR
+10:14:08.913 INFO  MainThread psafe.runner | fps capture 30.1 / model 5.5 | dropped 1718 | avg infer 175.0 ms | bright 117..118 contrast 71.7..72.8 diff 1.14..1.38 | Y CLEAR
+10:14:18.942 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 1965 | avg infer 175.1 ms | bright 117..119 contrast 71.7..72.8 diff 1.14..1.67 | Y CLEAR
+10:14:28.965 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.4 | dropped 2211 | avg infer 175.1 ms | bright 115..119 contrast 72.0..73.2 diff 1.16..4.78 | Y CLEAR
+10:14:38.994 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 2457 | avg infer 175.2 ms | bright 117..120 contrast 71.6..73.8 diff 1.22..4.01 | Y CLEAR
+10:14:49.011 INFO  MainThread psafe.runner | fps capture 29.9 / model 5.5 | dropped 2703 | avg infer 175.3 ms | bright 118..120 contrast 71.4..72.5 diff 1.12..1.67 | Y CLEAR
+10:14:59.019 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.4 | dropped 2949 | avg infer 175.6 ms | bright 118..119 contrast 71.1..72.5 diff 1.13..1.32 | Y CLEAR
+10:15:09.035 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 3193 | avg infer 175.5 ms | bright 119..119 contrast 71.4..72.5 diff 1.12..1.19 | Y CLEAR
+10:15:19.063 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.4 | dropped 3440 | avg infer 175.5 ms | bright 119..119 contrast 71.4..72.5 diff 1.13..1.41 | Y CLEAR
+10:15:29.069 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 3685 | avg infer 175.5 ms | bright 119..120 contrast 71.4..72.5 diff 1.13..1.28 | Y CLEAR
+10:15:39.075 INFO  MainThread psafe.runner | fps capture 30.1 / model 5.5 | dropped 3931 | avg infer 175.5 ms | bright 118..119 contrast 71.2..72.4 diff 1.12..1.39 | Y CLEAR
+10:15:49.101 INFO  MainThread psafe.runner | fps capture 30.0 / model 5.5 | dropped 4177 | avg infer 175.4 ms | bright 118..119 contrast 71.1..72.4 diff 1.13..1.31 | Y CLEAR
