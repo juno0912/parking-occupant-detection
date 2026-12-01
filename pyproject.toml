@@ -26,6 +26,8 @@ litert = ["ai-edge-litert"]
 hub = []
 # 출력 계층 (C: 상태 서버·콘솔은 표준 라이브러리만 / D: 신호등 ESP32 시리얼)
 ui = ["pyserial"]
+# 통신 측정 도구(tools/commbench)의 MQTT 방식에만 필요. UDP·TCP·HTTP는 표준 라이브러리만 쓴다
+commbench = ["paho-mqtt"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
